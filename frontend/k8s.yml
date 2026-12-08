@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata: 
-  name: frontend-Deployment
+  name: frontend-deployment
 spec: 
   replicas: 2
   selector:
@@ -30,4 +30,3 @@ spec:
     - port: 80
       targetPort: 5173
       nodePort: 30080
-      
